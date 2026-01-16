@@ -1,0 +1,12 @@
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_aGVscGVkLXNhd2ZseS03NS5jbGVyay5hY2NvdW50cy5kZXYk
+CLERK_SECRET_KEY=sk_test_fxt9rZ3TAR5TUxGahfNLsJXx1NwvQsZSfD9ldUHOsF   
+
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
+NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
+NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+
+# DATABASE_URL=psql 'postgresql://rahulroadsidecoder:npg_RsLfpwA7XQN8@ep-shiny-sound-a8jvaj6c-pooler.eastus2.azure.neon.tech/SansAi?sslmode=require&channel_binding=require'
+DATABASE_URL="postgresql://rahulroadsidecoder:npg_RsLfpwA7XQN8@ep-shiny-sound-a8jvaj6c-pooler.eastus2.azure.neon.tech/SansAi?sslmode=require&channel_binding=require"
+
+GEMINI_API_KEY=AIzaSyB7T7P_hFhw6meP9F7q-9mYAEfodf_DMcc
